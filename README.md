@@ -2,11 +2,6 @@
 <img width="1200" height="24" alt="ed7e6881-cae1-426a-870b-a5a26d15f3ae" src="https://github.com/user-attachments/assets/730088ff-ce90-485e-98fc-147c2157191e" />
 <img width="1180" height="610" alt="47ce7a8b-6ec3-47ba-b33b-3756686da31a" src="https://github.com/user-attachments/assets/178e6ab3-5247-4ca5-8b90-c8b4b6b1e51d" />
 <img width="1200" height="24" alt="ed7e6881-cae1-426a-870b-a5a26d15f3ae" src="https://github.com/user-attachments/assets/730088ff-ce90-485e-98fc-147c2157191e" />
-<img width="1200" height="132" alt="30023dca-15f9-416b-b83c-6d7cda24e767" src="https://github.com/user-attachments/assets/6432ab6b-71ac-4fad-bbbd-bea7d3150c40" />
- 
-<p align="center">
-  <img src="./assets/banner.svg" alt="Nishit Nayak — Full-Stack &amp; Frontend Engineer, Mumbai" width="100%" />
-</p>
 
 <p align="center">
   <a href="https://nishitsportfolio.netlify.app/">
@@ -23,9 +18,7 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
+<img width="1200" height="24" alt="ed7e6881-cae1-426a-870b-a5a26d15f3ae" src="https://github.com/user-attachments/assets/730088ff-ce90-485e-98fc-147c2157191e" />
 
 ### `01` — THE NARRATIVE
 
@@ -40,9 +33,7 @@
 | **`03` · Execution** | Shipping | Taking festival platforms, client sites &amp; team workflows from blank file to live. |
 | **`04` · Direction** | Full-Stack &amp; Beyond | Modern JS, React, Node.js, embedded systems, and desktop utilities. |
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
+<img width="1200" height="24" alt="ed7e6881-cae1-426a-870b-a5a26d15f3ae" src="https://github.com/user-attachments/assets/730088ff-ce90-485e-98fc-147c2157191e" />
 
 ### `02` — EXPERIENCE
 
@@ -52,9 +43,8 @@
 | `2024 — Present` | **Freelance Full-Stack Developer** | Independent Practice · Remote / Mumbai | Designing, building, and deploying bespoke websites using HTML5, CSS3, JavaScript, and React tooling. |
 | `Jun 2023 — Dec 2023` | **Software Engineering Intern** | AllSmiles · Mumbai | Contributed to frontend development, interactive UI polish, component structure, and team delivery. |
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
+
+<img width="1200" height="24" alt="ed7e6881-cae1-426a-870b-a5a26d15f3ae" src="https://github.com/user-attachments/assets/730088ff-ce90-485e-98fc-147c2157191e" />
 
 ### `03` — SELECTED WORK
 
@@ -71,9 +61,8 @@ A curated index of live platforms, client commissions, and desktop software.
 | `07` | **Freco Café** — Café brand identity &amp; menu showcase | Web Platform | `HTML5` `CSS3` `JavaScript` `Netlify` | [Live](https://shiny-dodol-955e2f.netlify.app/) |
 | `08` | **Kickstartzshoes** — Footwear storefront &amp; showcase | Web Platform | `HTML5` `CSS3` `JavaScript` `Netlify` | [Live](https://relaxed-speculoos-351c45.netlify.app/) |
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
+
+<img width="1200" height="24" alt="ed7e6881-cae1-426a-870b-a5a26d15f3ae" src="https://github.com/user-attachments/assets/730088ff-ce90-485e-98fc-147c2157191e" />
 
 ### `04` — DISCIPLINE & CREDENTIALS
 
@@ -109,23 +98,21 @@ A curated index of live platforms, client commissions, and desktop software.
 | **B.Sc. in Information Technology** | Thakur College of Science &amp; Commerce (Autonomous) · Mumbai | Ongoing · Focus: DSA, OOP &amp; Web Engineering |
 | **Diploma in C &amp; C++ Programming** | COMS-TECH IT World · ISO 9001:2015 · MSME | Jul 2025 · **Grade B+ (First Attempt)** · ID: `CTC/MAY/20291` |
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
+<img width="1200" height="24" alt="ed7e6881-cae1-426a-870b-a5a26d15f3ae" src="https://github.com/user-attachments/assets/730088ff-ce90-485e-98fc-147c2157191e" />
 
 ### `05` — ACTIVITY LEDGER
 
 <p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=Nishitnayak4&show_icons=true&hide_border=true&bg_color=0c0c0b&title_color=c8a97e&text_color=f0ece4&icon_color=c8a97e&ring_color=c8a97e&border_radius=6" alt="Nishit Nayak's GitHub stats" />
+  <img height="168" src="https://github-readme-stats-fast.vercel.app/api?username=Nishitnayak4&show_icons=true&hide_border=true&bg_color=0c0c0b&title_color=c8a97e&text_color=f0ece4&icon_color=c8a97e&ring_color=c8a97e&border_radius=6" alt="Nishit Nayak's GitHub stats" />
   &nbsp;&nbsp;
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishitnayak4&layout=compact&hide_border=true&bg_color=0c0c0b&title_color=c8a97e&text_color=f0ece4&border_radius=6" alt="Top languages" />
+  <img height="168" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nishitnayak4&layout=compact&hide_border=true&bg_color=0c0c0b&title_color=c8a97e&text_color=f0ece4&border_radius=6" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img height="156" src="https://streak-stats.demolab.com?user=Nishitnayak4&hide_border=true&background=0c0c0b&stroke=2a2823&ring=c8a97e&fire=c8a97e&currStreakLabel=c8a97e&sideLabels=b8b1a5&currStreakNum=f0ece4&sideNums=f0ece4&dates=938d82&border_radius=6" alt="Nishit Nayak's GitHub streak" />
 </p>
 
 <br />
 
-<p align="center">
-  <a href="mailto:nishitnayak0@gmail.com">
-    <img src="./assets/footer.svg" alt="Let's build something that lasts — nishitnayak0@gmail.com" width="100%" />
-  </a>
-</p>
+<img width="1200" height="132" alt="30023dca-15f9-416b-b83c-6d7cda24e767" src="https://github.com/user-attachments/assets/6432ab6b-71ac-4fad-bbbd-bea7d3150c40" />
 
